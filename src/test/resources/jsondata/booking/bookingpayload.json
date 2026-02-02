@@ -1,0 +1,11 @@
+{
+  "firstname": "Shantosh",
+  "lastname": "Kumar",
+  "totalprice": 555,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2025-12-25",
+    "checkout": "2025-12-30"
+  },
+  "additionalneeds": "Breakfast"
+}
